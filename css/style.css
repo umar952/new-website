@@ -1,0 +1,198 @@
+@font-face {
+    font-family: umar;
+    src: url(../fonts/Montserrat-Black.woff);
+}
+
+* {
+      box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-decoration:none;
+}
+
+body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+     font-family: umar;
+     list-style:none;
+}
+li {
+    list-style-type:none;
+}
+header {
+    background: green;
+    display:flex;
+    justify-content: space-between;
+    
+    
+}
+
+header nav ul li a{
+    color:#fff;
+}
+header nav ul li:hover a{
+    background: red;
+    padding:20px;
+}
+header nav ul li {
+    color:#fff;
+    padding:20px ;
+}
+header nav ul {
+   display:flex;
+}
+
+.submitbtn {
+    /* margin: 20px 0 0 0; */
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    /* background: url(../img/pexels-davidriano-975771.jpg) center center no-repeat/cover; */
+    background-image: url("../img/pexels-davidriano-975771.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+.section-heading h1{
+    position: relative;
+}
+
+.submitbtn >.section-heading>h1>cite{
+    color: red;
+}
+
+.submitbtn p {
+    line-height: 2;
+}
+
+.submitbtn button {
+    padding: 20px;
+    background-color: purple;
+    color: #fff;
+}
+
+.submitbtn button a {
+    color: #fff;
+}
+
+#knowMore {
+    background-color: aqua;
+    padding: 20px 0;
+    text-align: center;
+    color: #fff;
+    height: 220px ;
+}
+
+.squre {
+        border: 1px solid #eee;
+    width: 92px;
+    height: 73px;
+    margin: 20px auto;
+}
+
+.squre i {
+    text-align: center;
+    vertical-align: middle;
+    padding: 29px;
+}
+
+#aboutUs {
+    padding: 20px 0;
+    background-color: #b9adad;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.about-us>.left {
+    background-image: url("../img/programmer.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    width: 26%;
+    height: auto;
+}
+
+.about-us>.right {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+#logIn,#registration {
+    margin-top: 20px;
+}
+.logIn {
+    display: flex;
+    background: green;
+    justify-content: space-between;
+}
+
+.logIn>.left{
+    display: flex;
+    width: 52%;
+    align-items: anchor-center;
+    flex-direction: column;
+    align-self: anchor-center;
+}
+.logIn>.right {
+     display: flex;
+    flex-direction: column;
+    width: 50%;
+    background: orange;
+    padding:20px;
+}
+
+.registration {
+    display: flex;
+    background: #505f93;
+    justify-content: space-between;
+}
+
+.registration>.left{
+    display: flex;
+    width: 52%;
+    align-items: anchor-center;
+    flex-direction: column;
+    align-self: anchor-center;
+}
+.registration>.right {
+     display: flex;
+    flex-direction: column;
+    width: 50%;
+    background: blue;
+    padding:20px;
+}
+
+input {
+    display: block;
+    width: 100%;
+    padding: 6px;
+}
+
+input[type="text"],input[type="email"],input[type="password"]
+{
+    /* padding:10px; */
+    padding: 3px 0;
+    margin-top: 6px;
+}
+.submit-reset {
+    display:flex;
+    justify-content: space-around;
+    margin-top: 11px;
+}
+
+form {
+    
+    box-shadow: -2px 13px 46px blue;
+}
+
+
+.registration>.right>form{
+    box-shadow: 0 0 0 0 red;
+}
+
+
